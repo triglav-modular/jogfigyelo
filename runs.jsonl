@@ -72,3 +72,4 @@
 {"at": "2026-11-26T14:54:28+01:00", "found": {"kozlony": 1, "bhgy": 4}, "errors": []}
 {"at": "2026-11-27T14:52:46+01:00", "found": {"bhgy": 2}, "errors": []}
 {"at": "2026-11-28T13:59:40+01:00", "found": {"kozlony": 11}, "errors": []}
+{"at": "2026-11-29T14:24:51+01:00", "found": {}, "errors": ["kuria: /hu/jogegysegi-hatarozatok-hatalyos: nincs tétel az oldalon; megváltozott a szerkezete?", "kuria_bh: nincs lapszám az oldalon; megváltozott a szerkezete?"]}
