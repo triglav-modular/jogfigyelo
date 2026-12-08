@@ -638,6 +638,7 @@
    "https://magyarkozlony.hu/dokumentumok/12d87052258881676092520857de5186b4f9e7ae/megtekintes": "2026-08-05",
    "https://magyarkozlony.hu/dokumentumok/1974f8f96260a0832158eeb214bbe980f34a81ef/megtekintes": "2026-09-09",
    "https://magyarkozlony.hu/dokumentumok/1efef4d3e36b1df85e7e409234c0303aa4055a34/megtekintes": "2026-11-02",
+   "https://magyarkozlony.hu/dokumentumok/2064de5582dd9bdc32252f5f2dee4c8ff4c539ec/megtekintes": "2026-12-07",
    "https://magyarkozlony.hu/dokumentumok/2a17cecc66652926a6dca741f24f3d80e4a2ad73/megtekintes": "2026-09-04",
    "https://magyarkozlony.hu/dokumentumok/2c5a558d4c3553671fd23d21be38b58d89aab8fd/megtekintes": "2026-10-19",
    "https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes": "2026-11-30",
@@ -803,6 +804,7 @@
    "https://kuria-birosag.hu/hu/sajto/kuria-kozlemenye-25": "",
    "https://kuria-birosag.hu/hu/sajto/kuria-kozlemenye-az-orszagos-biroi-tanacs-velemenyerol": "2026-12-02",
    "https://kuria-birosag.hu/hu/sajto/kuria-kozlemenye-kfvvii3762620265-szamon-hozott-iteletrol": "2026-10-13",
+   "https://kuria-birosag.hu/hu/sajto/kuria-valasza-az-orszagos-biroi-tanacs-kinevezesekkel-kapcsolatos-megkereseseire": "2026-12-08",
    "https://kuria-birosag.hu/hu/sajto/kuria-valasza-sajtomegkeresesre": "2026-11-12",
    "https://kuria-birosag.hu/hu/sajto/kuria-vezetoinek-reszvetele-negyvenhetedik-jogasz-vandorgyulesen": "2026-10-19",
    "https://kuria-birosag.hu/hu/sajto/kuria-visszautasitja-munkatarsait-ert-tamadasokat": "2026-11-19",
@@ -816,14 +818,21 @@
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_2026_februar_0222_1.pdf": "",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_aprilis_0416_3.pdf": "",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_augusztus_0823.pdf": "",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_augusztus_1207.pdf": "2026-08",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_december_1216.pdf": "",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_januar_20260121.pdf": "",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_julius_0716_2_1.pdf": "",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_julius_1207.pdf": "2026-07",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_junius_0622_2.pdf": "",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_junius_1207.pdf": "2026-06",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_majus_0524_2.pdf": "",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_majus_1207.pdf": "2026-05",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_marcius_0318_1.pdf": "",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_november_1208.pdf": "2026-11",
    "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_oktober_1101.pdf": "2026-10",
-   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_szeptember_0926.pdf": "2026-09"
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_oktober_1207.pdf": "2026-10",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_szeptember_0926.pdf": "2026-09",
+   "https://kuria-birosag.hu/sites/default/files/kuriai_dontesek/bh_szeptember_1207.pdf": "2026-09"
   }
  }
 }
