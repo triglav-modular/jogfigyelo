@@ -98,3 +98,4 @@
 {"at": "2026-12-23T12:29:22+01:00", "found": {"kozlony": 1}, "errors": []}
 {"at": "2026-12-24T12:29:18+01:00", "found": {"kozlony": 3}, "errors": ["kuria: /hu/jogegysegi-hatarozatok-hatalyos: nincs tétel az oldalon; megváltozott a szerkezete?", "kuria_bh: nincs lapszám az oldalon; megváltozott a szerkezete?"]}
 {"at": "2026-12-25T12:32:30+01:00", "found": {}, "errors": []}
+{"at": "2026-12-26T11:59:04+01:00", "found": {}, "errors": []}
